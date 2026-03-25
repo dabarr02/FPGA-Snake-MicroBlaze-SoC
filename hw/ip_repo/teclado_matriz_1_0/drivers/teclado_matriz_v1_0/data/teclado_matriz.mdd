@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER teclado_matriz
+	OPTION supported_peripherals = (teclado_matriz);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = teclado_matriz;
+END DRIVER

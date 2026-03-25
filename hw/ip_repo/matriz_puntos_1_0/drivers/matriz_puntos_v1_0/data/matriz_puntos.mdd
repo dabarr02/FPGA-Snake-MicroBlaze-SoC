@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER matriz_puntos
+	OPTION supported_peripherals = (matriz_puntos);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = matriz_puntos;
+END DRIVER
